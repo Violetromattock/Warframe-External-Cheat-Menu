@@ -27,18 +27,18 @@ External Cheat Menu for Warframe. ESP,Aimbot.WH,radar, and customizable UI. Supp
   - Players
   - AI/NPCs
 - **Customization**:
-  - **FOV (Field of View)** – Adjustable aim radius
-  - **Aim Key** – Custom hotkey activation
-  - **Show FOV** – Visualize aim range
-  - **Aim Bone** – Head/Body/Random selection
-  - **Aim Smooth** – Adjustable tracking speed
+  - **FOV (Field of View)** – Adjustable aim radius.
+  - **Aim Key** – Custom hotkey activation.
+  - **Show FOV** – Visualize aim range.
+  - **Aim Bone** – Head/Body/Random selection.
+  - **Aim Smooth** – Adjustable tracking speed.
 
 ### **👁️ Visual Enhancements**
 - **ESP**:
-  - **Players** – Boxes, health bars, distance
-  - **NPCs/AI** – Detection and tracking
-  - **Loot** – Crates, storage lockers, item pickups
-  - **Scan Rewards** – Highlight scannable objects
+  - **Players** – Boxes, health bars, distance.
+  - **NPCs/AI** – Detection and tracking.
+  - **Loot** – Crates, storage lockers, item pickups.
+  - **Scan Rewards** – Highlight scannable objects.
 - **Visual Markers**:
   - **Lasers** – Shows enemy view direction
   - **2D/3D Boxes** – Customizable bounding boxes
