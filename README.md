@@ -40,17 +40,17 @@ External Cheat Menu for Warframe. ESP,Aimbot.WH,radar, and customizable UI. Supp
   - **Loot** – Crates, storage lockers, item pickups.
   - **Scan Rewards** – Highlight scannable objects.
 - **Visual Markers**:
-  - **Lasers** – Shows enemy view direction
-  - **2D/3D Boxes** – Customizable bounding boxes
-  - **Crosshair** – Center reticle
+  - **Lasers** – Shows enemy view direction.
+  - **2D/3D Boxes** – Customizable bounding boxes.
+  - **Crosshair** – Center reticle.
 - **Radar**:
-  - 2D minimap with zoom/distance controls
-  - Tracks players and loot locations
+  - 2D minimap with zoom/distance controls.
+  - Tracks players and loot locations.
 
 ### **⚡ Miscellaneous Features**
-- **Infinite Ammo** – Unlimited weapon ammunition
-- **Undetected** – No game crashes or FPS drops
-- **Fullscreen Support** – Works in borderless/windowed modes
+- **Infinite Ammo** – Unlimited weapon ammunition.
+- **Undetected** – No game crashes or FPS drops.
+- **Fullscreen Support** – Works in borderless/windowed modes.
 
 ---
 ## 📥 **How to Use**
